@@ -4,6 +4,10 @@ docker
 tailwind + shadcn
 ## Getting Started
 
+clone repo
+```bash
+git clone https://github.com/MahiroKamui/starter-template.git
+```
 install all packages
 ```bash
 npm install
