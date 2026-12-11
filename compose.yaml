@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16.15-bookworm
+    environment:
+      POSTGRES_USER: templateUser
+      POSTGRES_PASSWORD: templatePassword # important!!! replace this
+      POSTGRES_DB: dbName
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
